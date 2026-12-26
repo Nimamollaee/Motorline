@@ -1,0 +1,359 @@
+.studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1.42fr) minmax(364px, 1fr);
+  gap: 22px;
+}
+.stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px 28px 30px;
+  background:
+    radial-gradient(ellipse at 50% 34%, #f0eeff, transparent 71%),
+    linear-gradient(180deg, #f9f8ff, white);
+  min-height: 475px;
+}
+.stage-head {
+  font-size: 13px;
+  font-weight: 600;
+  color: #656589;
+}
+#clock {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 1px;
+}
+.center {
+  text-align: center;
+  padding: 35px 0 0;
+}
+.orb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 50%;
+  width: 135px;
+  height: 135px;
+  margin: 0 auto 38px;
+  background:
+    radial-gradient(ellipse at 27% 13%, #a79aff, transparent 60%),
+    radial-gradient(ellipse at 90% 94%, #3328b9, transparent 80%), #6958f5;
+  box-shadow:
+    0 12px 40px #4c35d62b,
+    0 0 0 13px #7d66ff11,
+    0 0 0 27px #7657fe0a;
+}
+.orb i {
+  display: block;
+  border-radius: 10px;
+  width: 5px;
+  background: white;
+}
+[data-phase="playing"] .orb i,
+[data-phase="listening"] .orb i {
+  animation: bars 0.95s infinite alternate ease-in-out;
+}
+[data-phase="processing"] .orb {
+  animation: breathe 1.4s infinite alternate;
+}
+[data-phase="paused"] .orb {
+  filter: grayscale(0.85);
+}
+@keyframes bars {
+  from {
+    transform: scaleY(0.5);
+  }
+  to {
+    transform: scaleY(1.13);
+  }
+}
+@keyframes breathe {
+  to {
+    transform: scale(0.88);
+  }
+}
+#phase {
+  font-size: 25px;
+  letter-spacing: -0.7px;
+}
+#guide {
+  max-width: 412px;
+  padding: 0 8px;
+  min-height: 44px;
+  margin: 7px auto;
+  line-height: 1.55;
+}
+#meter {
+  width: 125px;
+  height: 5px;
+  margin: 14px auto 18px;
+  background: #e3defa;
+  overflow: hidden;
+  border-radius: 12px;
+  visibility: hidden;
+}
+[data-phase="listening"] #meter {
+  visibility: visible;
+}
+#meter div {
+  height: 100%;
+  background: #6451e4;
+  width: 0;
+  transition: width 80ms;
+}
+#join {
+  margin: auto;
+  min-width: 185px;
+  min-height: 48px;
+  font-size: 16px;
+  border-radius: 25px;
+  box-shadow: 0 6px 15px #4725bc20;
+}
+.setup {
+  padding: 21px 24px;
+  display: grid;
+  gap: 19px;
+}
+#number {
+  width: 100%;
+  font: inherit;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+  background: white;
+  border-radius: 9px;
+  border: 1px solid #d7dce8;
+  padding: 11px 9px;
+  margin-top: -10px;
+  color: var(--ink);
+}
+.voice-list {
+  display: flex;
+  gap: 9px;
+  margin-top: 10px;
+}
+.voice {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  position: relative;
+}
+.voice:has([aria-pressed="true"]) {
+  background: #f5f4ff;
+  border-color: #7162e5;
+  color: var(--purple);
+}
+.choose {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex: auto;
+  padding: 13px 10px;
+  text-align: left;
+}
+.radio {
+  border: 1px solid #bcc3d4;
+  width: 13px;
+  height: 13px;
+  border-radius: 100%;
+  flex-shrink: 0;
+}
+[aria-pressed="true"] .radio {
+  border: 4px solid var(--purple);
+}
+.preview {
+  background: white;
+  border: 1px solid #ddd9f7;
+  width: 31px;
+  height: 31px;
+  position: absolute;
+  right: 9px;
+  top: 8px;
+  border-radius: 50%;
+  color: var(--purple);
+}
+.preview:hover {
+  background: #ebe7ff;
+}
+.studio small {
+  display: block;
+  font-size: 12px;
+  margin-top: 4px;
+  line-height: 1.45;
+}
+.voice small {
+  margin-left: -20px;
+}
+.voice-list:has([data-voice="coral"]) .preview {
+  top: 9px;
+  right: 6px;
+  width: 25px;
+  height: 25px;
+}
+.switch {
+  align-items: flex-start;
+}
+.switch,
+.toggle {
+  cursor: pointer;
+}
+.studio input[type="checkbox"] {
+  accent-color: var(--purple);
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  margin: 2px 0 0;
+}
+.info {
+  background: #f6f7fb;
+  padding: 13px 15px;
+  border-radius: 10px;
+  color: #59637a;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+.talk-buttons,
+.toggle {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.hang,
+.hang:hover {
+  color: white;
+  background: #c73249;
+  border-color: #c73249;
+}
+.hang svg {
+  transform: rotate(135deg);
+}
+.toggle {
+  font-size: 13px;
+  margin: 16px auto 0;
+  color: var(--faint);
+  width: max-content;
+}
+#studioSide {
+  display: flex;
+  flex-direction: column;
+}
+#stream {
+  height: 365px;
+  flex-grow: 1;
+  overflow: auto;
+  scrollbar-width: thin;
+  padding: 12px 20px;
+}
+.dialog {
+  display: flex;
+  gap: 14px;
+  margin: 14px 0 24px;
+  overflow-wrap: anywhere;
+}
+.dialog p {
+  color: #333d59;
+  margin-top: 4px;
+}
+.dialog.agent b {
+  color: var(--purple);
+}
+.dialog.caller b {
+  color: var(--green);
+}
+@media (max-width: 1110px) {
+  .voice-list:has([data-voice="coral"]) {
+    flex-direction: column;
+  }
+  .voice-list:has([data-voice="coral"]) small {
+    display: inline;
+    margin: 0 0 0 12px;
+  }
+  .stage {
+    padding: 20px 14px;
+  }
+}
+@media (max-width: 840px) {
+  .studio {
+    grid-template-columns: 1fr;
+  }
+  .stage {
+    min-height: 370px;
+  }
+  .center {
+    padding: 23px 0 0;
+  }
+  .orb {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 29px;
+    gap: 4px;
+    box-shadow:
+      0 0 0 9px #7d66ff11,
+      0 0 0 18px #7657fe0a;
+  }
+  .orb i {
+    width: 4px;
+  }
+  #phase {
+    font-size: 22px;
+  }
+  #meter {
+    margin: 8px auto 12px;
+  }
+  .setup {
+    padding: 18px;
+  }
+}
+@media (max-width: 500px) {
+  nav {
+    gap: 0;
+    justify-content: space-between;
+  }
+  nav button {
+    font-size: 13px;
+  }
+  .stage-head {
+    font-size: 12px;
+  }
+  #guide {
+    font-size: 13px;
+  }
+  .talk-buttons {
+    gap: 5px;
+  }
+  .talk-buttons button {
+    padding: 10px 8px;
+    gap: 3px;
+    font-size: 12px;
+  }
+  .talk-buttons button svg {
+    display: none;
+  }
+  .stage {
+    padding: 17px 9px;
+  }
+  .intro {
+    gap: 9px;
+  }
+  .setup {
+    padding: 15px;
+  }
+  .choose {
+    padding: 12px 7px;
+    gap: 5px;
+  }
+  .preview {
+    right: 6px;
+  }
+  .voice small {
+    font-size: 11px;
+    margin-left: -13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .orb,
+  .orb i {
+    animation: none !important;
+  }
+}

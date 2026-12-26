@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Motorline · Voice interviews</title>
+    <link rel="icon" href="/static/mark.svg" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="stylesheet" href="/static/live.css" />
+    <script defer src="/static/client.js"></script>
+    <script defer src="/static/live.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <div class="brand">
+          <img src="/static/mark.svg" width="34" height="34" alt="" />Motorline
+        </div>
+        <nav aria-label="Workspace">
+          <button id="liveTab">Live call</button
+          ><button id="samples">Evaluations</button
+          ><button id="calls">Calls</button
+          ><button id="people">Call list</button>
+        </nav>
+        <div id="engine"></div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <div>
+          <h1 id="title">Live call</h1>
+          <p id="subtitle"></p>
+        </div>
+        <div class="actions" id="actions"></div>
+      </section>
+      <div role="status" id="notice"></div>
+      <section id="content"></section>
+      <footer>
+        <span id="schedule"></span
+        ><span>Simulated calls only · No telephone network</span>
+      </footer>
+    </main>
+  </body>
+</html>

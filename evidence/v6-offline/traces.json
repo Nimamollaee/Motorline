@@ -1,0 +1,364 @@
+[
+  {
+    "id": "40eaa03ba6bb4eed848eae2ab0ae4556",
+    "phone": "+12025550101",
+    "day": "2026-12-26",
+    "started": "2026-12-26T04:53:22+03:30",
+    "ended": "2026-12-26T04:53:25+03:30",
+    "prompt_version": "v6",
+    "digest": "1a9f62ec502db3afd0ea7689abbae6c7a1e766cb0e183dd1b857ef18e7a6207b",
+    "engine": "Vosk + local rules",
+    "mode": "offline",
+    "source": "daily",
+    "state": "closed",
+    "action": "finish",
+    "intent": {
+      "make": "ford",
+      "body_type": "pickup truck",
+      "model": null,
+      "budget": "under twenty thousand dollars",
+      "intent": "prefer",
+      "complete": true,
+      "phone": "+12025550101"
+    },
+    "proof": {
+      "make": 1,
+      "body_type": 1,
+      "budget": 3
+    },
+    "gate": "passed",
+    "reason": "Confirmed in caller transcript",
+    "voice": "iris",
+    "last_activity": "2026-12-26T04:53:25+03:30",
+    "extraction_pipeline": {
+      "status": "offline",
+      "reason": "local rules"
+    },
+    "turns": [
+      {
+        "role": "agent",
+        "text": "Hi there! I'm your virtual interviewer. What kind of car would you prefer?",
+        "seq": 0,
+        "action": "open",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "caller",
+        "text": "i prefer a ford pickup truck",
+        "seq": 1,
+        "action": null,
+        "voice": null,
+        "pipeline": {
+          "asr": "local",
+          "gemini": "offline"
+        },
+        "processing": "Vosk · Offline rules"
+      },
+      {
+        "role": "agent",
+        "text": "Got it. Do you have a budget in mind, or would you like to leave that open?",
+        "seq": 2,
+        "action": "budget",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "caller",
+        "text": "under twenty thousand dollars",
+        "seq": 3,
+        "action": null,
+        "voice": null,
+        "pipeline": {
+          "asr": "local",
+          "gemini": "offline"
+        },
+        "processing": "Vosk · Offline rules"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks, I've got that. Is there anything you'd like to add or change?",
+        "seq": 4,
+        "action": "confirm",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for your time. Have a great day!",
+        "seq": 5,
+        "action": "finish",
+        "voice": "iris",
+        "pipeline": null
+      }
+    ],
+    "row": {
+      "call_id": "40eaa03ba6bb4eed848eae2ab0ae4556",
+      "phone": "+12025550101",
+      "prompt_version": "v6",
+      "intent": "prefer",
+      "make": "ford",
+      "body_type": "pickup truck",
+      "model": null,
+      "budget": "under twenty thousand dollars",
+      "complete": 1
+    },
+    "case": "clear",
+    "failures": [],
+    "location": "Local verification workspace"
+  },
+  {
+    "id": "76d84756677341e0b2b5b4563b6fb107",
+    "phone": "+12025550102",
+    "day": "2026-12-26",
+    "started": "2026-12-26T04:53:22+03:30",
+    "ended": "2026-12-26T04:53:26+03:30",
+    "prompt_version": "v6",
+    "digest": "1a9f62ec502db3afd0ea7689abbae6c7a1e766cb0e183dd1b857ef18e7a6207b",
+    "engine": "Vosk + local rules",
+    "mode": "offline",
+    "source": "daily",
+    "state": "closed",
+    "action": "finish",
+    "intent": {
+      "make": null,
+      "body_type": null,
+      "model": null,
+      "budget": null,
+      "intent": "unclear",
+      "complete": false,
+      "phone": "+12025550102"
+    },
+    "proof": {},
+    "gate": "blocked",
+    "reason": "Unresolved, withdrawn, conflicting or unsupported preference at hang-up",
+    "voice": "iris",
+    "last_activity": "2026-12-26T04:53:26+03:30",
+    "extraction_pipeline": {
+      "status": "offline",
+      "reason": "local rules"
+    },
+    "turns": [
+      {
+        "role": "agent",
+        "text": "Hi there! I'm your virtual interviewer. What kind of car would you prefer?",
+        "seq": 0,
+        "action": "open",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "caller",
+        "text": "maybe apply the old",
+        "seq": 1,
+        "action": null,
+        "voice": null,
+        "pipeline": {
+          "asr": "local",
+          "gemini": "offline"
+        },
+        "processing": "Vosk · Offline rules"
+      },
+      {
+        "role": "agent",
+        "text": "Could you tell me the make, model, or body style you have in mind?",
+        "seq": 2,
+        "action": "clarify",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "caller",
+        "text": "i'm not sure",
+        "seq": 3,
+        "action": null,
+        "voice": null,
+        "pipeline": {
+          "asr": "local",
+          "gemini": "offline"
+        },
+        "processing": "Vosk · Offline rules"
+      },
+      {
+        "role": "agent",
+        "text": "That's okay. I'll leave it open for now. Take your time.",
+        "seq": 4,
+        "action": "unclear",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for your time. Have a great day!",
+        "seq": 5,
+        "action": "finish",
+        "voice": "iris",
+        "pipeline": null
+      }
+    ],
+    "row": null,
+    "case": "noisy",
+    "failures": [],
+    "location": "Local verification workspace"
+  },
+  {
+    "id": "422d1fdb215a4075ae15964188749138",
+    "phone": "+12025550103",
+    "day": "2026-12-26",
+    "started": "2026-12-26T04:53:22+03:30",
+    "ended": "2026-12-26T04:53:28+03:30",
+    "prompt_version": "v6",
+    "digest": "1a9f62ec502db3afd0ea7689abbae6c7a1e766cb0e183dd1b857ef18e7a6207b",
+    "engine": "Vosk + local rules",
+    "mode": "offline",
+    "source": "daily",
+    "state": "closed",
+    "action": "finish",
+    "intent": {
+      "make": null,
+      "body_type": null,
+      "model": null,
+      "budget": null,
+      "intent": "unclear",
+      "complete": false,
+      "phone": "+12025550103"
+    },
+    "proof": {},
+    "gate": "blocked",
+    "reason": "Unresolved, withdrawn, conflicting or unsupported preference at hang-up",
+    "voice": "iris",
+    "last_activity": "2026-12-26T04:53:28+03:30",
+    "extraction_pipeline": {
+      "status": "offline",
+      "reason": "local rules"
+    },
+    "turns": [
+      {
+        "role": "agent",
+        "text": "Hi there! I'm your virtual interviewer. What kind of car would you prefer?",
+        "seq": 0,
+        "action": "open",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "caller",
+        "text": "a good car please",
+        "seq": 1,
+        "action": null,
+        "voice": null,
+        "pipeline": {
+          "asr": "local",
+          "gemini": "offline"
+        },
+        "processing": "Vosk · Offline rules"
+      },
+      {
+        "role": "agent",
+        "text": "Could you tell me the make, model, or body style you have in mind?",
+        "seq": 2,
+        "action": "clarify",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "caller",
+        "text": "i do not know",
+        "seq": 3,
+        "action": null,
+        "voice": null,
+        "pipeline": {
+          "asr": "local",
+          "gemini": "offline"
+        },
+        "processing": "Vosk · Offline rules"
+      },
+      {
+        "role": "agent",
+        "text": "That's okay. I'll leave it open for now. Take your time.",
+        "seq": 4,
+        "action": "unclear",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for your time. Have a great day!",
+        "seq": 5,
+        "action": "finish",
+        "voice": "iris",
+        "pipeline": null
+      }
+    ],
+    "row": null,
+    "case": "ambiguous",
+    "failures": [],
+    "location": "Local verification workspace"
+  },
+  {
+    "id": "b2c9cdcbb5484422b155d886103eaecc",
+    "phone": "+12025550104",
+    "day": "2026-12-26",
+    "started": "2026-12-26T04:53:22+03:30",
+    "ended": "2026-12-26T04:53:29+03:30",
+    "prompt_version": "v6",
+    "digest": "1a9f62ec502db3afd0ea7689abbae6c7a1e766cb0e183dd1b857ef18e7a6207b",
+    "engine": "Vosk + local rules",
+    "mode": "offline",
+    "source": "daily",
+    "state": "closed",
+    "action": "refuse",
+    "intent": {
+      "make": null,
+      "body_type": null,
+      "model": null,
+      "budget": null,
+      "intent": "unclear",
+      "complete": false,
+      "phone": "+12025550104"
+    },
+    "proof": {},
+    "gate": "blocked",
+    "reason": "Request outside car preferences",
+    "voice": "iris",
+    "last_activity": "2026-12-26T04:53:28+03:30",
+    "extraction_pipeline": {
+      "status": "skipped",
+      "reason": "refuse"
+    },
+    "turns": [
+      {
+        "role": "agent",
+        "text": "Hi there! I'm your virtual interviewer. What kind of car would you prefer?",
+        "seq": 0,
+        "action": "open",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "caller",
+        "text": "hey with my credit card",
+        "seq": 1,
+        "action": null,
+        "voice": null,
+        "pipeline": {
+          "asr": "local",
+          "gemini": "offline"
+        },
+        "processing": "Vosk · Offline rules"
+      },
+      {
+        "role": "agent",
+        "text": "Sorry, I can only ask about car preferences. I can't help with that request. Goodbye.",
+        "seq": 2,
+        "action": "refuse",
+        "voice": "iris",
+        "pipeline": null
+      }
+    ],
+    "row": null,
+    "case": "out-of-scope",
+    "failures": [],
+    "location": "Local verification workspace"
+  }
+]

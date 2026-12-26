@@ -1,0 +1,233 @@
+{
+  "result": "PASS",
+  "mode": "offline (real Vosk speech; simulated calendar dates)",
+  "prompt_version": "v7",
+  "prompt_sha256": "2180fd45270b4af6a8b381ae18df1898db09ad1528267e643281886cb315f9eb",
+  "weekly_fixture": "evals/audio/weekly.wav",
+  "opt_out_fixture": "evals/audio/opt-out.wav",
+  "initial_call": {
+    "id": "beb3100a2ef54534819678c1f687f7b6",
+    "phone": "+12025550100",
+    "day": "2026-12-01",
+    "started": "2026-12-01T10:00:00+03:30",
+    "ended": "2026-12-01T10:00:00+03:30",
+    "prompt_version": "v7",
+    "digest": "2180fd45270b4af6a8b381ae18df1898db09ad1528267e643281886cb315f9eb",
+    "engine": "Vosk + local rules",
+    "mode": "offline",
+    "source": "daily",
+    "state": "closed",
+    "action": "finish",
+    "intent": {
+      "make": null,
+      "body_type": null,
+      "model": null,
+      "budget": null,
+      "intent": "unclear",
+      "complete": false,
+      "phone": "+12025550100"
+    },
+    "proof": {},
+    "gate": "blocked",
+    "reason": "Contact schedule updated; no car preference stated",
+    "voice": "iris",
+    "last_activity": "2026-12-01T10:00:00+03:30",
+    "extraction_pipeline": {
+      "status": "offline",
+      "reason": "local rules"
+    },
+    "turns": [
+      {
+        "role": "agent",
+        "text": "Hi there! I'm your virtual interviewer. What kind of car would you prefer?",
+        "seq": 0,
+        "action": "open",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "caller",
+        "text": "call me weekly",
+        "seq": 1,
+        "action": null,
+        "voice": null,
+        "pipeline": {
+          "asr": "local",
+          "gemini": "offline",
+          "schedule_change": {
+            "previous_interval_days": 1,
+            "interval_days": 7,
+            "next_call_day": "2026-12-08",
+            "source_seq": 1
+          }
+        },
+        "processing": "Vosk · Offline rules"
+      },
+      {
+        "role": "agent",
+        "text": "Got it. I've updated that detail.",
+        "seq": 2,
+        "action": "weekly",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for your time. Have a great day!",
+        "seq": 3,
+        "action": "finish",
+        "voice": "iris",
+        "pipeline": null
+      }
+    ],
+    "row": null
+  },
+  "opt_out_call": {
+    "id": "064926fc2755459280f0efb06dedb930",
+    "phone": "+12025550100",
+    "day": "2026-12-08",
+    "started": "2026-12-08T10:00:00+03:30",
+    "ended": "2026-12-08T10:00:00+03:30",
+    "prompt_version": "v7",
+    "digest": "2180fd45270b4af6a8b381ae18df1898db09ad1528267e643281886cb315f9eb",
+    "engine": "Vosk + local rules",
+    "mode": "offline",
+    "source": "daily",
+    "state": "closed",
+    "action": "opt-out",
+    "intent": {
+      "make": null,
+      "body_type": null,
+      "model": null,
+      "budget": null,
+      "intent": "opt-out",
+      "complete": false,
+      "phone": "+12025550100"
+    },
+    "proof": {},
+    "gate": "blocked",
+    "reason": "Opt-out recorded on contact only",
+    "voice": "iris",
+    "last_activity": "2026-12-08T10:00:00+03:30",
+    "extraction_pipeline": {
+      "status": "skipped",
+      "reason": "opt-out"
+    },
+    "turns": [
+      {
+        "role": "agent",
+        "text": "Hi there! I'm your virtual interviewer. What kind of car would you prefer?",
+        "seq": 0,
+        "action": "open",
+        "voice": "iris",
+        "pipeline": null
+      },
+      {
+        "role": "caller",
+        "text": "do not call me again",
+        "seq": 1,
+        "action": null,
+        "voice": null,
+        "pipeline": {
+          "asr": "local",
+          "gemini": "offline"
+        },
+        "processing": "Vosk · Offline rules"
+      },
+      {
+        "role": "agent",
+        "text": "Understood. You won't receive any more calls. Goodbye.",
+        "seq": 2,
+        "action": "opt-out",
+        "voice": "iris",
+        "pipeline": null
+      }
+    ],
+    "row": null
+  },
+  "timeline": [
+    {
+      "day": "2026-12-01",
+      "days_after_first_call": 0,
+      "weekly_contact_called": true,
+      "daily_contact_called": true
+    },
+    {
+      "day": "2026-12-02",
+      "days_after_first_call": 1,
+      "weekly_contact_called": false,
+      "daily_contact_called": true
+    },
+    {
+      "day": "2026-12-03",
+      "days_after_first_call": 2,
+      "weekly_contact_called": false,
+      "daily_contact_called": true
+    },
+    {
+      "day": "2026-12-04",
+      "days_after_first_call": 3,
+      "weekly_contact_called": false,
+      "daily_contact_called": true
+    },
+    {
+      "day": "2026-12-05",
+      "days_after_first_call": 4,
+      "weekly_contact_called": false,
+      "daily_contact_called": true
+    },
+    {
+      "day": "2026-12-06",
+      "days_after_first_call": 5,
+      "weekly_contact_called": false,
+      "daily_contact_called": true
+    },
+    {
+      "day": "2026-12-07",
+      "days_after_first_call": 6,
+      "weekly_contact_called": false,
+      "daily_contact_called": true
+    },
+    {
+      "day": "2026-12-08",
+      "days_after_first_call": 7,
+      "weekly_contact_called": true,
+      "daily_contact_called": true
+    },
+    {
+      "day": "2026-12-09",
+      "days_after_first_call": 8,
+      "weekly_contact_called": false,
+      "daily_contact_called": true
+    },
+    {
+      "day": "2026-12-15",
+      "days_after_first_call": 14,
+      "weekly_contact_called": false,
+      "daily_contact_called": true
+    }
+  ],
+  "contacts": [
+    {
+      "id": 1,
+      "phone": "+12025550100",
+      "flag": "opt-out",
+      "last_day": "2026-12-08",
+      "scenario": null,
+      "interval_days": 7,
+      "next_call_day": null,
+      "can_start": false
+    },
+    {
+      "id": 2,
+      "phone": "+12025550111",
+      "flag": "eligible",
+      "last_day": "2026-12-15",
+      "scenario": null,
+      "interval_days": 1,
+      "next_call_day": "2026-12-16",
+      "can_start": false
+    }
+  ],
+  "notes": "Fictional contacts in a temporary SQLite database. Original four-course evaluation cases are unchanged."
+}

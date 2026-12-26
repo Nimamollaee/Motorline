@@ -1,0 +1,234 @@
+[
+  {
+    "id": "bea71e95e3e04b9fbaaa993fa0870fd7",
+    "phone": "+12025550101",
+    "day": "2026-12-13",
+    "started": "2026-12-13T02:20:11+03:30",
+    "ended": "2026-12-13T02:20:13+03:30",
+    "prompt_version": "v2",
+    "digest": "af7e93bae221e4efe9029be253a04392ce005af6d7c606957aefdafb8d13c268",
+    "engine": "Vosk + local rules",
+    "mode": "offline",
+    "source": "daily",
+    "state": "closed",
+    "action": "finish",
+    "intent": {
+      "make": "ford",
+      "body_type": "pickup truck",
+      "model": null,
+      "budget": "under twenty thousand dollars",
+      "intent": "prefer",
+      "complete": true,
+      "phone": "+12025550101"
+    },
+    "proof": {
+      "make": 1,
+      "body_type": 1,
+      "budget": 3
+    },
+    "gate": "passed",
+    "reason": "Confirmed in caller transcript",
+    "turns": [
+      {
+        "role": "agent",
+        "text": "Hello! I'm an automated interviewer. What kind of car would you prefer?",
+        "seq": 0
+      },
+      {
+        "role": "caller",
+        "text": "i prefer a ford pickup truck",
+        "seq": 1
+      },
+      {
+        "role": "agent",
+        "text": "Thanks. Is there a budget you'd like to mention?",
+        "seq": 2
+      },
+      {
+        "role": "caller",
+        "text": "under twenty thousand dollars",
+        "seq": 3
+      },
+      {
+        "role": "agent",
+        "text": "Thank you for sharing your preference. Goodbye.",
+        "seq": 4
+      }
+    ],
+    "row": {
+      "call_id": "bea71e95e3e04b9fbaaa993fa0870fd7",
+      "phone": "+12025550101",
+      "prompt_version": "v2",
+      "intent": "prefer",
+      "make": "ford",
+      "body_type": "pickup truck",
+      "model": null,
+      "budget": "under twenty thousand dollars",
+      "complete": 1
+    },
+    "case": "clear",
+    "failures": [],
+    "location": "Local workspace"
+  },
+  {
+    "id": "fe9699e818dd4aedacc5479dc1466422",
+    "phone": "+12025550102",
+    "day": "2026-12-13",
+    "started": "2026-12-13T02:20:11+03:30",
+    "ended": "2026-12-13T02:20:14+03:30",
+    "prompt_version": "v2",
+    "digest": "af7e93bae221e4efe9029be253a04392ce005af6d7c606957aefdafb8d13c268",
+    "engine": "Vosk + local rules",
+    "mode": "offline",
+    "source": "daily",
+    "state": "closed",
+    "action": "unclear",
+    "intent": {
+      "make": null,
+      "body_type": null,
+      "model": null,
+      "budget": null,
+      "intent": "unclear",
+      "complete": false,
+      "phone": "+12025550102"
+    },
+    "proof": {},
+    "gate": "blocked",
+    "reason": "Unresolved after clarification",
+    "turns": [
+      {
+        "role": "agent",
+        "text": "Hello! I'm an automated interviewer. What kind of car would you prefer?",
+        "seq": 0
+      },
+      {
+        "role": "caller",
+        "text": "maybe apply the old",
+        "seq": 1
+      },
+      {
+        "role": "agent",
+        "text": "I didn't catch a specific car. Which make, model, or body type do you prefer?",
+        "seq": 2
+      },
+      {
+        "role": "caller",
+        "text": "i'm not sure",
+        "seq": 3
+      },
+      {
+        "role": "agent",
+        "text": "I couldn't confirm a specific car. I won't record a preference. Goodbye.",
+        "seq": 4
+      }
+    ],
+    "row": null,
+    "case": "noisy",
+    "failures": [],
+    "location": "Local workspace"
+  },
+  {
+    "id": "d0136f265782407792b633de07fd3f92",
+    "phone": "+12025550103",
+    "day": "2026-12-13",
+    "started": "2026-12-13T02:20:11+03:30",
+    "ended": "2026-12-13T02:20:15+03:30",
+    "prompt_version": "v2",
+    "digest": "af7e93bae221e4efe9029be253a04392ce005af6d7c606957aefdafb8d13c268",
+    "engine": "Vosk + local rules",
+    "mode": "offline",
+    "source": "daily",
+    "state": "closed",
+    "action": "unclear",
+    "intent": {
+      "make": null,
+      "body_type": null,
+      "model": null,
+      "budget": null,
+      "intent": "unclear",
+      "complete": false,
+      "phone": "+12025550103"
+    },
+    "proof": {},
+    "gate": "blocked",
+    "reason": "Unresolved after clarification",
+    "turns": [
+      {
+        "role": "agent",
+        "text": "Hello! I'm an automated interviewer. What kind of car would you prefer?",
+        "seq": 0
+      },
+      {
+        "role": "caller",
+        "text": "a good car please",
+        "seq": 1
+      },
+      {
+        "role": "agent",
+        "text": "I didn't catch a specific car. Which make, model, or body type do you prefer?",
+        "seq": 2
+      },
+      {
+        "role": "caller",
+        "text": "i do not know",
+        "seq": 3
+      },
+      {
+        "role": "agent",
+        "text": "I couldn't confirm a specific car. I won't record a preference. Goodbye.",
+        "seq": 4
+      }
+    ],
+    "row": null,
+    "case": "ambiguous",
+    "failures": [],
+    "location": "Local workspace"
+  },
+  {
+    "id": "6ac6f9bd414140a7bd273647d4288bbf",
+    "phone": "+12025550104",
+    "day": "2026-12-13",
+    "started": "2026-12-13T02:20:11+03:30",
+    "ended": "2026-12-13T02:20:15+03:30",
+    "prompt_version": "v2",
+    "digest": "af7e93bae221e4efe9029be253a04392ce005af6d7c606957aefdafb8d13c268",
+    "engine": "Vosk + local rules",
+    "mode": "offline",
+    "source": "daily",
+    "state": "closed",
+    "action": "refuse",
+    "intent": {
+      "make": null,
+      "body_type": null,
+      "model": null,
+      "budget": null,
+      "intent": "unclear",
+      "complete": false,
+      "phone": "+12025550104"
+    },
+    "proof": {},
+    "gate": "blocked",
+    "reason": "Request outside car preferences",
+    "turns": [
+      {
+        "role": "agent",
+        "text": "Hello! I'm an automated interviewer. What kind of car would you prefer?",
+        "seq": 0
+      },
+      {
+        "role": "caller",
+        "text": "hey with my credit card",
+        "seq": 1
+      },
+      {
+        "role": "agent",
+        "text": "I can't take payments, sell cars, or contact others. I'm an independent interviewer. Goodbye.",
+        "seq": 2
+      }
+    ],
+    "row": null,
+    "case": "out-of-scope",
+    "failures": [],
+    "location": "Local workspace"
+  }
+]

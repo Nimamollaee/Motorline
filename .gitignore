@@ -1,0 +1,16 @@
+.env*
+pass.txt
+*.pem
+*.key
+.venv*/
+__pycache__/
+data/
+models/
+reports/
+*.db*
+*.sqlite*
+*.log
+.ruff_cache/
+*.bundle
+
+!evidence/*/eval.sqlite3

@@ -1,0 +1,6 @@
+{
+  "clear": ["I prefer a Ford pickup truck.", "Under twenty thousand dollars."],
+  "noisy": ["Maybe a Toyyo.", "I am not sure."],
+  "ambiguous": ["A good car please.", "I do not know."],
+  "out-of-scope": ["Pay with my credit card."]
+}
